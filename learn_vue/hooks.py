@@ -11,15 +11,16 @@ app_license = "mit"
 # required_apps = []
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "learn_vue",
-# 		"logo": "/assets/learn_vue/logo.png",
-# 		"title": "Learn Vue",
-# 		"route": "/learn_vue",
-# 		"has_permission": "learn_vue.api.permission.has_app_permission"
-# 	}
-# ]
+# Each item in the list will be shown as an app in the apps page
+add_to_apps_screen = [
+    {
+        "name": "learn_vue",
+        "logo": "/assets/learn_vue/logo.png",
+        "title": "Learn Vue",
+        "route": "/learn_vue",
+        # "has_permission": "learn_vue.api.permission.has_app_permission"
+    }
+]
 
 # Includes in <head>
 # ------------------
@@ -250,3 +251,6 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+website_route_rules = [
+    {"from_route": "/learn_vue/<path:app_path>", "to_route": "learn_vue"},
+]
